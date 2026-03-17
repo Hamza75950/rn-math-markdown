@@ -1,0 +1,17 @@
+type nul > .npmignore
+```
+
+Paste this inside `.npmignore`:
+```
+# Dev files
+__mocks__/
+src/__tests__/
+example/
+node_modules/
+dist/
+
+# Config files
+jest.config.js
+tsconfig.json
+*.log
+.DS_Store
